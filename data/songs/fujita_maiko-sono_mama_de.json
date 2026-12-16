@@ -1,0 +1,240 @@
+{
+  "slug": "fujita_maiko-sono_mama_de",
+  "title": {
+    "kanji": "そのままで",
+    "romaji": "Sono mama de",
+    "english": "Just as it is"
+  },
+  "artist": "Fujita Maiko",
+  "album": "",
+  "lines": [
+    {
+      "kanji": "君から何をもらっただろう",
+      "romaji": "Kimi kara nani o moratta darou",
+      "en": "I wonder what I have received from you",
+      "id": "Apa gerangan yang telah kuterima darimu"
+    },
+    {
+      "kanji": "何もあげられていないと",
+      "romaji": "Nanimo agerarete inai to",
+      "en": "That I have not been able to give you anything",
+      "id": "Bahwa tak sedikit pun kuberi padamu"
+    },
+    {
+      "kanji": "君は言うかもしれないけれど",
+      "romaji": "Kimi wa iu kamoshirenai keredo",
+      "en": "You might say so, but",
+      "id": "Mungkin kau berkata begitu, namun"
+    },
+    {
+      "kanji": "君から　そうだね　元気をもらった",
+      "romaji": "Kimi kara sou da ne genki o moratta",
+      "en": "From you, yes, I received energy",
+      "id": "Darimu, ya, kuterima semangat"
+    },
+    {
+      "kanji": "何度も笑顔をもらった",
+      "romaji": "Nando mo egao o moratta",
+      "en": "I received smiles countless times",
+      "id": "Berkali-kali kuterima senyuman"
+    },
+    {
+      "kanji": "言葉にできない思いをもらった",
+      "romaji": "Kotoba ni dekinai omoi o moratta",
+      "en": "I received feelings that words cannot express",
+      "id": "Kuterima rasa yang tak terucap kata"
+    },
+    {
+      "kanji": "めげずにいること",
+      "romaji": "Megezu ni iru koto",
+      "en": "To keep going without being discouraged",
+      "id": "Untuk tetap tegar tanpa menyerah"
+    },
+    {
+      "kanji": "簡単じゃないよね",
+      "romaji": "Kantan ja nai yo ne",
+      "en": "It is not easy, is it",
+      "id": "Bukanlah hal yang mudah, bukan?"
+    },
+    {
+      "kanji": "面倒見が良くて",
+      "romaji": "Mendōmi ga yokute",
+      "en": "You are caring and attentive",
+      "id": "Kau yang penuh perhatian"
+    },
+    {
+      "kanji": "いつもがんばってて",
+      "romaji": "Itsumo ganbattete",
+      "en": "Always doing your best",
+      "id": "Selalu berjuang sekuat tenaga"
+    },
+    {
+      "kanji": "そんな君に伝えたい",
+      "romaji": "Sonna kimi ni tsutaetai",
+      "en": "I want to tell you, who are like that",
+      "id": "Ingin kusampaikan padamu yang demikian"
+    },
+    {
+      "kanji": "うまくできなくていいよ",
+      "romaji": "Umaku dekinakute ii yo",
+      "en": "It is okay if you cannot do it well",
+      "id": "Tak apa bila kau tak mampu melakukannya dengan sempurna"
+    },
+    {
+      "kanji": "そのままでいいんだよ",
+      "romaji": "Sono mama de ii nda yo",
+      "en": "It is okay to stay just as you are",
+      "id": "Tak apa menjadi dirimu apa adanya"
+    },
+    {
+      "kanji": "たまには自分のために",
+      "romaji": "Tama ni wa jibun no tame ni",
+      "en": "Sometimes, for your own sake",
+      "id": "Sesekali, untuk dirimu sendiri"
+    },
+    {
+      "kanji": "泣いてもいいんだよ",
+      "romaji": "Naite mo ii nda yo",
+      "en": "It is okay to cry",
+      "id": "Tak apa bila kau menangis"
+    },
+    {
+      "kanji": "絆は手探りで築いていくから",
+      "romaji": "Kizuna wa tesaguri de kizuite iku kara",
+      "en": "Because bonds are built by feeling our way forward",
+      "id": "Sebab ikatan dibangun dengan meraba langkah"
+    },
+    {
+      "kanji": "こんなに楽しいんだよね",
+      "romaji": "Konna ni tanoshii nda yo ne",
+      "en": "It is this much fun, isn't it",
+      "id": "Begitu menyenangkannya, bukan?"
+    },
+    {
+      "kanji": "少し離れるくらいじゃ",
+      "romaji": "Sukoshi hanareru kurai ja",
+      "en": "Just being a little apart",
+      "id": "Hanya dengan sedikit berjauhan"
+    },
+    {
+      "kanji": "壊れたりしない",
+      "romaji": "Kowaretari shinai",
+      "en": "Will not break",
+      "id": "Takkan hancur"
+    },
+    {
+      "kanji": "強そうに見えて",
+      "romaji": "Tsuyosou ni miete",
+      "en": "Looking strong",
+      "id": "Tampak kuat"
+    },
+    {
+      "kanji": "本当は弱い君",
+      "romaji": "Hontō wa yowai kimi",
+      "en": "You who are truly weak",
+      "id": "Kau yang sesungguhnya lemah"
+    },
+    {
+      "kanji": "弱そうに見えて",
+      "romaji": "Yowasou ni miete",
+      "en": "Looking weak",
+      "id": "Tampak lemah"
+    },
+    {
+      "kanji": "本当は強い君",
+      "romaji": "Hontō wa tsuyoi kimi",
+      "en": "You who are truly strong",
+      "id": "Kau yang sesungguhnya kuat"
+    },
+    {
+      "kanji": "そのどちらも　君だから",
+      "romaji": "Sono dochira mo kimi dakara",
+      "en": "Because both of them are you",
+      "id": "Sebab keduanya adalah dirimu"
+    },
+    {
+      "kanji": "つらい時には一人で",
+      "romaji": "Tsurai toki ni wa hitori de",
+      "en": "When times are hard, alone",
+      "id": "Saat sulit melanda, jangan sendiri"
+    },
+    {
+      "kanji": "抱え込まないでいて",
+      "romaji": "Kakaekomanai de ite",
+      "en": "Do not hold it all in",
+      "id": "Jangan menanggung semuanya sendiri"
+    },
+    {
+      "kanji": "弱音吐いてもいいんだし",
+      "romaji": "Yowane haite mo ii nda shi",
+      "en": "It is okay to voice your complaints",
+      "id": "Tak apa bila kau mengeluh"
+    },
+    {
+      "kanji": "休んでいいんだよ",
+      "romaji": "Yasunde ii nda yo",
+      "en": "It is okay to rest",
+      "id": "Tak apa bila kau beristirahat"
+    },
+    {
+      "kanji": "うまくできなくていいよ",
+      "romaji": "Umaku dekinakute ii yo",
+      "en": "It is okay if you cannot do it well",
+      "id": "Tak apa bila kau tak mampu melakukannya dengan sempurna"
+    },
+    {
+      "kanji": "そのままでいいんだよ",
+      "romaji": "Sono mama de ii nda yo",
+      "en": "It is okay to stay just as you are",
+      "id": "Tak apa menjadi dirimu apa adanya"
+    },
+    {
+      "kanji": "たまには自分のために",
+      "romaji": "Tama ni wa jibun no tame ni",
+      "en": "Sometimes, for your own sake",
+      "id": "Sesekali, untuk dirimu sendiri"
+    },
+    {
+      "kanji": "泣いてもいいんだよ",
+      "romaji": "Naite mo ii nda yo",
+      "en": "It is okay to cry",
+      "id": "Tak apa bila kau menangis"
+    },
+    {
+      "kanji": "つらい時には一人で",
+      "romaji": "Tsurai toki ni wa hitori de",
+      "en": "When times are hard, alone",
+      "id": "Saat sulit melanda, jangan sendiri"
+    },
+    {
+      "kanji": "抱え込まないでいて",
+      "romaji": "Kakaekomanai de ite",
+      "en": "Do not hold it all in",
+      "id": "Jangan menanggung semuanya sendiri"
+    },
+    {
+      "kanji": "どんな時だって君は",
+      "romaji": "Donna toki datte kimi wa",
+      "en": "No matter when, you",
+      "id": "Kapan pun, kau"
+    },
+    {
+      "kanji": "一人じゃないんだよ",
+      "romaji": "Hitori ja nai nda yo",
+      "en": "Are not alone",
+      "id": "Tidaklah sendirian"
+    },
+    {
+      "kanji": "lalalalala...",
+      "romaji": "lalalalala...",
+      "en": "lalalalala...",
+      "id": "lalalalala..."
+    },
+    {
+      "kanji": "そのままでいいんだよ",
+      "romaji": "Sono mama de ii nda yo",
+      "en": "It is okay to stay just as you are",
+      "id": "Tak apa menjadi dirimu apa adanya"
+    }
+  ]
+}
