@@ -1,0 +1,270 @@
+{
+  "slug": "fujita_maiko-atarash_sekai",
+  "title": {
+    "kanji": "新しい世界",
+    "romaji": "Atarashī sekai",
+    "english": "A New World"
+  },
+  "artist": "Fujita Maiko",
+  "album": "片想い",
+  "lines": [
+    {
+      "kanji": "私の知ってる世界は",
+      "romaji": "Watashi no shitteru sekai wa",
+      "en": "The world I know",
+      "id": "Dunia yang kukenal"
+    },
+    {
+      "kanji": "まだほんの少しで",
+      "romaji": "Mada honno sukoshi de",
+      "en": "Is still only a tiny bit",
+      "id": "Masih hanyalah sedikit"
+    },
+    {
+      "kanji": "それでも新しいものを",
+      "romaji": "Soredemo atarashii mono o",
+      "en": "Even so, new things",
+      "id": "Meski begitu, hal-hal baru"
+    },
+    {
+      "kanji": "すぐには認められないでいる",
+      "romaji": "Sugu ni wa mitomerarenai de iru",
+      "en": "I cannot accept right away",
+      "id": "Tak langsung mampu kuterima"
+    },
+    {
+      "kanji": "偏見は素晴らしい世界を",
+      "romaji": "Henken wa subarashii sekai o",
+      "en": "Prejudice, a wonderful world",
+      "id": "Prasangka, dunia yang menakjubkan"
+    },
+    {
+      "kanji": "見逃してしまうから",
+      "romaji": "Minogashite shimau kara",
+      "en": "Makes us overlook",
+      "id": "Membuat kita melewatkannya"
+    },
+    {
+      "kanji": "心を開かなければ",
+      "romaji": "Kokoro o hirakanakereba",
+      "en": "If you do not open your heart",
+      "id": "Bila tak membuka hati"
+    },
+    {
+      "kanji": "何も見つけられない",
+      "romaji": "Nanimo mitsukerarenai",
+      "en": "You cannot find anything",
+      "id": "Takkan menemukan apa pun"
+    },
+    {
+      "kanji": "この街は汚れた水の中でも",
+      "romaji": "Kono machi wa yogoreta mizu no naka demo",
+      "en": "In this town, even in polluted water",
+      "id": "Di kota ini, bahkan dalam air yang tercemar"
+    },
+    {
+      "kanji": "小さな命が強く生きていて",
+      "romaji": "Chiisana inochi ga tsuyoku ikite ite",
+      "en": "Small lives live strongly",
+      "id": "Nyawa-nyawa kecil hidup dengan kuat"
+    },
+    {
+      "kanji": "少し狭くなった空の色も",
+      "romaji": "Sukoshi semaku natta sora no iro mo",
+      "en": "The color of the sky that has grown a little narrow",
+      "id": "Warna langit yang sedikit menyempit"
+    },
+    {
+      "kanji": "そして人々も",
+      "romaji": "Soshite hitobito mo",
+      "en": "And the people too",
+      "id": "Dan orang-orang pun"
+    },
+    {
+      "kanji": "懐かしい あの町の人たちと",
+      "romaji": "Natsukashii ano machi no hitotachi to",
+      "en": "Are unchanged from the people of that dear town",
+      "id": "Tak berubah dari orang-orang kota yang kurindukan itu"
+    },
+    {
+      "kanji": "何一つ変わらないよ",
+      "romaji": "Nani hitotsu kawaranai yo",
+      "en": "Not a single thing has changed",
+      "id": "Tak satu pun yang berubah"
+    },
+    {
+      "kanji": "ほんの一部を見ただけで",
+      "romaji": "Honno ichibu o mita dake de",
+      "en": "Just by seeing a tiny part",
+      "id": "Hanya karena melihat sebagian kecil"
+    },
+    {
+      "kanji": "勝手にがっかりして",
+      "romaji": "Katte ni gakkari shite",
+      "en": "Disappointing myself on my own",
+      "id": "Kecewa sendiri tanpa dasar"
+    },
+    {
+      "kanji": "何も知らないまま何かに",
+      "romaji": "Nanimo shiranai mama nanika ni",
+      "en": "Without knowing anything, at something",
+      "id": "Tanpa tahu apa pun, pada sesuatu"
+    },
+    {
+      "kanji": "批判をするのはもうやめよう",
+      "romaji": "Hihan o suru no wa mou yameyou",
+      "en": "Let me stop criticizing",
+      "id": "Mari berhenti mengkritik"
+    },
+    {
+      "kanji": "あの町へ帰るたび",
+      "romaji": "Ano machi e kaeru tabi",
+      "en": "Every time I return to that town",
+      "id": "Tiap kali kembali ke kota itu"
+    },
+    {
+      "kanji": "やっぱりここにいたい",
+      "romaji": "Yappari koko ni itai",
+      "en": "I want to stay here after all",
+      "id": "Ternyata ingin tetap di sini"
+    },
+    {
+      "kanji": "そう思う日もあったけど",
+      "romaji": "Sou omou hi mo atta kedo",
+      "en": "There were days I thought so, but",
+      "id": "Ada hari saat kupikir begitu, namun"
+    },
+    {
+      "kanji": "見渡せば周りには",
+      "romaji": "Miwataseba mawari ni wa",
+      "en": "When I look around, around me",
+      "id": "Saat kupandangi sekeliling"
+    },
+    {
+      "kanji": "出会えてよかった人ばかり",
+      "romaji": "Deaete yokatta hito bakari",
+      "en": "Only people I am glad to have met",
+      "id": "Hanyalah orang-orang yang kusyukuri perjumpaannya"
+    },
+    {
+      "kanji": "淋しい思いもあるけど それ以上に",
+      "romaji": "Sabishii omoi mo aru kedo sore ijou ni",
+      "en": "There is loneliness too, but more than that",
+      "id": "Ada rasa sepi, namun lebih dari itu"
+    },
+    {
+      "kanji": "かけがえのない人との 出会いがあった",
+      "romaji": "Kakegae no nai hito to no deai ga atta",
+      "en": "There were encounters with irreplaceable people",
+      "id": "Ada perjumpaan dengan orang yang tak tergantikan"
+    },
+    {
+      "kanji": "知らない世界へ飛び込むのは すごく",
+      "romaji": "Shiranai sekai e tobikomu no wa sugoku",
+      "en": "Leaping into an unknown world takes a lot of",
+      "id": "Menceburkan diri ke dunia yang tak dikenal sungguh"
+    },
+    {
+      "kanji": "勇気がいるけど",
+      "romaji": "Yuuki ga iru kedo",
+      "en": "Courage, but",
+      "id": "Butuh keberanian, namun"
+    },
+    {
+      "kanji": "必ず見ていてくれる人がいること",
+      "romaji": "Kanarazu mite ite kureru hito ga iru koto",
+      "en": "That there is always someone watching over you",
+      "id": "Bahwa pasti ada orang yang menjagamu"
+    },
+    {
+      "kanji": "わかったんだ",
+      "romaji": "Wakatta nda",
+      "en": "I have come to understand",
+      "id": "Aku telah memahaminya"
+    },
+    {
+      "kanji": "誰かのことばかりうらやましくて",
+      "romaji": "Dareka no koto bakari urayamashikute",
+      "en": "Always envious of others",
+      "id": "Selalu mencemburui orang lain"
+    },
+    {
+      "kanji": "素直に人を褒められなかった あの日",
+      "romaji": "Sunao ni hito o homerarenakatta ano hi",
+      "en": "That day I could not honestly praise anyone",
+      "id": "Hari saat tak mampu memuji orang dengan tulus"
+    },
+    {
+      "kanji": "でも今は少しずつ変わり始めてる",
+      "romaji": "Demo ima wa sukoshi zutsu kawarihajimeteru",
+      "en": "But now I am beginning to change little by little",
+      "id": "Namun kini aku mulai berubah sedikit demi sedikit"
+    },
+    {
+      "kanji": "きっと変わっていける",
+      "romaji": "Kitto kawatte ikeru",
+      "en": "I can surely keep changing",
+      "id": "Pasti bisa terus berubah"
+    },
+    {
+      "kanji": "この街へ来て 私が見つけたもの",
+      "romaji": "Kono machi e kite watashi ga mitsuketa mono",
+      "en": "What I found after coming to this town",
+      "id": "Yang kutemukan setelah datang ke kota ini"
+    },
+    {
+      "kanji": "まだ ほんの少しだけれど",
+      "romaji": "Mada honno sukoshi dakedo",
+      "en": "Is still only a tiny bit, but",
+      "id": "Masih hanyalah sedikit, namun"
+    },
+    {
+      "kanji": "今ここにいなければ きっと何も",
+      "romaji": "Ima koko ni inakereba kitto nanimo",
+      "en": "If I were not here now, surely nothing",
+      "id": "Bila bukan di sini sekarang, pasti tak ada"
+    },
+    {
+      "kanji": "見つからなかった",
+      "romaji": "Mitsukaranakatta",
+      "en": "Would have been found",
+      "id": "Yang akan kutemukan"
+    },
+    {
+      "kanji": "あの頃は本当によかったと",
+      "romaji": "Ano koro wa hontou ni yokatta to",
+      "en": "That those days were truly good",
+      "id": "Bahwa masa itu sungguh menyenangkan"
+    },
+    {
+      "kanji": "思う日も必ずあるけど",
+      "romaji": "Omou hi mo kanarazu aru kedo",
+      "en": "There will surely be days I think so, but",
+      "id": "Pasti ada hari saat kupikir begitu, namun"
+    },
+    {
+      "kanji": "あの頃が一番じゃいけないよ",
+      "romaji": "Ano koro ga ichiban ja ikenai yo",
+      "en": "Those days must not be the best",
+      "id": "Masa itu tak boleh menjadi yang terbaik"
+    },
+    {
+      "kanji": "この先へ進むほど",
+      "romaji": "Kono saki e susumu hodo",
+      "en": "The further ahead you go",
+      "id": "Semakin maju ke depan"
+    },
+    {
+      "kanji": "もっと素晴らしい世界が",
+      "romaji": "Motto subarashii sekai ga",
+      "en": "A more wonderful world",
+      "id": "Dunia yang lebih menakjubkan"
+    },
+    {
+      "kanji": "きっと待っているから",
+      "romaji": "Kitto matte iru kara",
+      "en": "Is surely waiting",
+      "id": "Pasti menanti"
+    }
+  ]
+}
