@@ -1,0 +1,300 @@
+{
+  "slug": "fujita_maiko-itsuka",
+  "title": {
+    "kanji": "いつか",
+    "romaji": "Itsuka",
+    "english": "Someday"
+  },
+  "artist": "Fujita Maiko",
+  "album": "忘れられない人",
+  "lines": [
+    {
+      "kanji": "涙の夜をいくつ",
+      "romaji": "Namida no yoru o ikutsu",
+      "en": "How many nights of tears",
+      "id": "Berapa banyak malam berair mata"
+    },
+    {
+      "kanji": "越えてきただろう",
+      "romaji": "Koete kita darou",
+      "en": "Have I crossed, I wonder",
+      "id": "Telah kulewati"
+    },
+    {
+      "kanji": "夜は明けるのに",
+      "romaji": "Yoru wa akeru no ni",
+      "en": "Even though the night breaks",
+      "id": "Meski malam berganti fajar"
+    },
+    {
+      "kanji": "心は痛いまま",
+      "romaji": "Kokoro wa itai mama",
+      "en": "My heart remains in pain",
+      "id": "Hatiku tetap terasa sakit"
+    },
+    {
+      "kanji": "あとどれくらい",
+      "romaji": "Ato dore kurai",
+      "en": "How much longer",
+      "id": "Berapa lama lagi"
+    },
+    {
+      "kanji": "こんな気持ちになったら",
+      "romaji": "Konna kimochi ni nattara",
+      "en": "If I keep feeling like this",
+      "id": "Bila terus merasakan begini"
+    },
+    {
+      "kanji": "彼を忘れること",
+      "romaji": "Kare o wasureru koto",
+      "en": "To forget him",
+      "id": "Untuk melupakannya"
+    },
+    {
+      "kanji": "できるんだろう",
+      "romaji": "Dekiru ndarou",
+      "en": "Will I be able to",
+      "id": "Akankah mampu"
+    },
+    {
+      "kanji": "テーブルに",
+      "romaji": "Teeburu ni",
+      "en": "On the table",
+      "id": "Di atas meja"
+    },
+    {
+      "kanji": "カップを置いて",
+      "romaji": "Kappu o oite",
+      "en": "Setting down the cup",
+      "id": "Meletakkan cangkir"
+    },
+    {
+      "kanji": "友達が私に",
+      "romaji": "Tomodachi ga watashi ni",
+      "en": "My friend said to me",
+      "id": "Sahabatku berkata padaku"
+    },
+    {
+      "kanji": "こう言ってくれたの",
+      "romaji": "Kou itte kureta no",
+      "en": "These words",
+      "id": "Seperti ini"
+    },
+    {
+      "kanji": "「彼のことはもう一生",
+      "romaji": "\"Kare no koto wa mou isshou",
+      "en": "\"About him, for the rest of your life",
+      "id": "\"Tentang dirinya, seumur hidupmu"
+    },
+    {
+      "kanji": "好きな人のままだよ",
+      "romaji": "Suki na hito no mama da yo",
+      "en": "He will remain someone you love",
+      "id": "Dia akan tetap menjadi orang yang kau cintai"
+    },
+    {
+      "kanji": "忘れられないんだから",
+      "romaji": "Wasurerarenai nda kara",
+      "en": "Because you cannot forget him",
+      "id": "Karena kau tak mampu melupakannya"
+    },
+    {
+      "kanji": "忘れなくていいんだよ",
+      "romaji": "Wasurenakute ii nda yo",
+      "en": "It is okay not to forget",
+      "id": "Tak apa bila tak melupakannya"
+    },
+    {
+      "kanji": "だけどいつか大切に",
+      "romaji": "Dakedo itsuka taisetsu ni",
+      "en": "But someday, someone you will cherish",
+      "id": "Namun suatu hari, seseorang yang kan kau hargai"
+    },
+    {
+      "kanji": "思える人に出会えるから」",
+      "romaji": "Omoeru hito ni deaeru kara\"",
+      "en": "You will meet someone you can treasure\"",
+      "id": "Akan kau jumpai\""
+    },
+    {
+      "kanji": "季節は変わっていく",
+      "romaji": "Kisetsu wa kawatte iku",
+      "en": "The seasons change",
+      "id": "Musim pun berganti"
+    },
+    {
+      "kanji": "あなたの名前を",
+      "romaji": "Anata no namae o",
+      "en": "Your name",
+      "id": "Namamu"
+    },
+    {
+      "kanji": "呼ばない日々にも",
+      "romaji": "Yobanai hibi ni mo",
+      "en": "To days when I do not call it",
+      "id": "Pada hari-hari tanpa memanggilnya"
+    },
+    {
+      "kanji": "慣れてきたよ",
+      "romaji": "Narete kita yo",
+      "en": "I have grown accustomed",
+      "id": "Aku pun mulai terbiasa"
+    },
+    {
+      "kanji": "優しい人に出会ったり",
+      "romaji": "Yasashii hito ni deattari",
+      "en": "Meeting kind people",
+      "id": "Berjumpa dengan orang yang lembut"
+    },
+    {
+      "kanji": "誰かと過ごしてもだめ",
+      "romaji": "Dareka to sugoshite mo dame",
+      "en": "Even spending time with someone does not work",
+      "id": "Meski menghabiskan waktu dengan seseorang, tak berhasil"
+    },
+    {
+      "kanji": "比べてしまうから",
+      "romaji": "Kurabete shimau kara",
+      "en": "Because I end up comparing",
+      "id": "Karena akhirnya kubandingkan"
+    },
+    {
+      "kanji": "今でも誰より会いたい",
+      "romaji": "Ima demo dare yori aitai",
+      "en": "Even now, more than anyone, I want to see you",
+      "id": "Bahkan kini, lebih dari siapa pun, aku merindukanmu"
+    },
+    {
+      "kanji": "ただあなたに会いたい",
+      "romaji": "Tada anata ni aitai",
+      "en": "I just want to see you",
+      "id": "Aku hanya ingin bertemu denganmu"
+    },
+    {
+      "kanji": "記憶だけが笑顔だけが",
+      "romaji": "Kioku dake ga egao dake ga",
+      "en": "Only the memories, only the smiles",
+      "id": "Hanya kenangan, hanya senyuman"
+    },
+    {
+      "kanji": "残ったまま恋しい",
+      "romaji": "Nokotta mama koishii",
+      "en": "Remain, and I miss them",
+      "id": "Yang tersisa, dan kurindukan"
+    },
+    {
+      "kanji": "やり場のない感情を",
+      "romaji": "Yariba no nai kanjou o",
+      "en": "These feelings with nowhere to go",
+      "id": "Perasaan yang tak punya tempat bermuara"
+    },
+    {
+      "kanji": "いつまで抱え続けるんだろう",
+      "romaji": "Itsu made kakaetsuzukeru ndarou",
+      "en": "How long will I keep carrying them",
+      "id": "Sampai kapan akan terus kubawa"
+    },
+    {
+      "kanji": "私はまた出会えるかな",
+      "romaji": "Watashi wa mata deaeru ka na",
+      "en": "Will I be able to meet someone again",
+      "id": "Akankah aku bisa berjumpa lagi"
+    },
+    {
+      "kanji": "あなたを好きになれたように",
+      "romaji": "Anata o suki ni nareta you ni",
+      "en": "Like I was able to come to love you",
+      "id": "Seperti aku bisa mencintaimu"
+    },
+    {
+      "kanji": "心から人を",
+      "romaji": "Kokoro kara hito o",
+      "en": "From the heart, someone",
+      "id": "Dengan sepenuh hati, seseorang"
+    },
+    {
+      "kanji": "また好きになれるのかな",
+      "romaji": "Mata suki ni nareru no ka na",
+      "en": "Will I be able to come to love again",
+      "id": "Akankah bisa kembali mencintai"
+    },
+    {
+      "kanji": "なりたいよ",
+      "romaji": "Naritai yo",
+      "en": "I want to",
+      "id": "Aku ingin"
+    },
+    {
+      "kanji": "彼のことはもう一生",
+      "romaji": "Kare no koto wa mou isshou",
+      "en": "About him, for the rest of your life",
+      "id": "Tentang dirinya, seumur hidupmu"
+    },
+    {
+      "kanji": "好きな人のままだよ",
+      "romaji": "Suki na hito no mama da yo",
+      "en": "He will remain someone you love",
+      "id": "Dia akan tetap menjadi orang yang kau cintai"
+    },
+    {
+      "kanji": "忘れられないんだから",
+      "romaji": "Wasurerarenai nda kara",
+      "en": "Because you cannot forget him",
+      "id": "Karena kau tak mampu melupakannya"
+    },
+    {
+      "kanji": "忘れなくていいんだよ",
+      "romaji": "Wasurenakute ii nda yo",
+      "en": "It is okay not to forget",
+      "id": "Tak apa bila tak melupakannya"
+    },
+    {
+      "kanji": "今でも誰より会いたい",
+      "romaji": "Ima demo dare yori aitai",
+      "en": "Even now, more than anyone, I want to see you",
+      "id": "Bahkan kini, lebih dari siapa pun, aku merindukanmu"
+    },
+    {
+      "kanji": "ただあなたに会いたい",
+      "romaji": "Tada anata ni aitai",
+      "en": "I just want to see you",
+      "id": "Aku hanya ingin bertemu denganmu"
+    },
+    {
+      "kanji": "記憶だけが笑顔だけが",
+      "romaji": "Kioku dake ga egao dake ga",
+      "en": "Only the memories, only the smiles",
+      "id": "Hanya kenangan, hanya senyuman"
+    },
+    {
+      "kanji": "残ったまま恋しい",
+      "romaji": "Nokotta mama koishii",
+      "en": "Remain, and I miss them",
+      "id": "Yang tersisa, dan kurindukan"
+    },
+    {
+      "kanji": "だけどいつか大切に",
+      "romaji": "Dakedo itsuka taisetsu ni",
+      "en": "But someday, someone you will cherish",
+      "id": "Namun suatu hari, seseorang yang kan kau hargai"
+    },
+    {
+      "kanji": "思える人に出会えるから",
+      "romaji": "Omoeru hito ni deaeru kara",
+      "en": "You will meet someone you can treasure",
+      "id": "Akan kau jumpai"
+    },
+    {
+      "kanji": "出会えるよ",
+      "romaji": "Deaeru yo",
+      "en": "You will meet them",
+      "id": "Kau akan berjumpa"
+    },
+    {
+      "kanji": "出会えるよ",
+      "romaji": "Deaeru yo",
+      "en": "You will meet them",
+      "id": "Kau akan berjumpa"
+    }
+  ]
+}
