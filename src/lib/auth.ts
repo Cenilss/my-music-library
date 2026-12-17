@@ -9,6 +9,11 @@ export interface AuthStatus {
   username: string;
   avatar_url?: string;
   name?: string;
+  user?: {
+    login: string;
+    avatar_url?: string;
+    name?: string | null;
+  } | null;
 }
 
 export interface SessionPayload {
@@ -36,6 +41,10 @@ export function getAuthenticatedUser(): AuthStatus {
       authorized: true,
       mode: "local",
       username: "local",
+      user: {
+        login: "local",
+        name: "Local Developer",
+      },
     };
   }
 
@@ -48,6 +57,7 @@ export function getAuthenticatedUser(): AuthStatus {
       authorized: false,
       mode: "unauthenticated",
       username: "",
+      user: null,
     };
   }
 
@@ -72,6 +82,11 @@ export function getAuthenticatedUser(): AuthStatus {
         username: userLogin,
         avatar_url: parsed.avatar_url,
         name: parsed.name ?? undefined,
+        user: {
+          login: userLogin,
+          avatar_url: parsed.avatar_url,
+          name: parsed.name ?? null,
+        },
       };
     }
   } catch {
@@ -82,6 +97,7 @@ export function getAuthenticatedUser(): AuthStatus {
     authorized: false,
     mode: "unauthenticated",
     username: "",
+    user: null,
   };
 }
 
