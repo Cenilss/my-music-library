@@ -1,0 +1,312 @@
+{
+  "slug": "fujita_maiko-sos",
+  "title": {
+    "kanji": "SOS",
+    "romaji": "SOS",
+    "english": "SOS"
+  },
+  "artist": "Fujita Maiko",
+  "album": "片想い",
+  "lines": [
+    {
+      "kanji": "頑張り方は",
+      "romaji": "Ganbarikata wa",
+      "en": "How to work hard",
+      "id": "Cara berjuang"
+    },
+    {
+      "kanji": "次々身につけてきたのに",
+      "romaji": "Tsugitsugi mi ni tsukete kita no ni",
+      "en": "I have learned one after another, and yet",
+      "id": "Telah kupelajari satu demi satu, namun"
+    },
+    {
+      "kanji": "頼り方は なぜ",
+      "romaji": "Tayorikata wa naze",
+      "en": "Why is it that how to rely on others",
+      "id": "Mengapa cara bersandar pada orang lain"
+    },
+    {
+      "kanji": "身についてないんだろう",
+      "romaji": "Mi ni tsuite nai ndarou",
+      "en": "Has not sunk into me",
+      "id": "Tak juga kukuasai"
+    },
+    {
+      "kanji": "大変なのは",
+      "romaji": "Taihen na no wa",
+      "en": "That it is hard",
+      "id": "Bahwa yang berat itu"
+    },
+    {
+      "kanji": "自分だけじゃないんだからと",
+      "romaji": "Jibun dake ja nai nda kara to",
+      "en": "Is not only me",
+      "id": "Bukan hanya aku"
+    },
+    {
+      "kanji": "思うたび またこらえてる",
+      "romaji": "Omou tabi mata koraeteru",
+      "en": "Every time I think so, I endure again",
+      "id": "Tiap kali kupikir begitu, aku kembali menahan diri"
+    },
+    {
+      "kanji": "なんでこんなに 一人で",
+      "romaji": "Nande konna ni hitori de",
+      "en": "Why am I carrying it all alone",
+      "id": "Mengapa aku menanggungnya sendiri"
+    },
+    {
+      "kanji": "抱えてるんだろう",
+      "romaji": "Kakaeteru ndarou",
+      "en": "This much by myself",
+      "id": "Sebegini rupanya"
+    },
+    {
+      "kanji": "つらくて 苦しい時",
+      "romaji": "Tsurakute kurushii toki",
+      "en": "When it is hard and painful",
+      "id": "Saat berat dan sesak"
+    },
+    {
+      "kanji": "そばにいる人に",
+      "romaji": "Soba ni iru hito ni",
+      "en": "To the person beside you",
+      "id": "Pada orang yang ada di sisimu"
+    },
+    {
+      "kanji": "言ってみよう「助けて」って",
+      "romaji": "Itte miyou \"Tasukete\" tte",
+      "en": "Let us try saying \"Help me\"",
+      "id": "Mari coba katakan \"Tolong aku\""
+    },
+    {
+      "kanji": "時には",
+      "romaji": "Toki ni wa",
+      "en": "Sometimes",
+      "id": "Sesekali"
+    },
+    {
+      "kanji": "ありがとうやごめんねの言葉より",
+      "romaji": "Arigatou ya gomen ne no kotoba yori",
+      "en": "More than words like thank you or sorry",
+      "id": "Lebih dari kata terima kasih atau maaf"
+    },
+    {
+      "kanji": "大切かもしれない",
+      "romaji": "Taisetsu kamoshirenai",
+      "en": "It might be more important",
+      "id": "Mungkin itu lebih berharga"
+    },
+    {
+      "kanji": "簡単そうに言うけど",
+      "romaji": "Kantan sou ni iu kedo",
+      "en": "You say it as if it is easy, but",
+      "id": "Kau mengatakannya seakan mudah, namun"
+    },
+    {
+      "kanji": "代わりにやってみて",
+      "romaji": "Kawari ni yatte mite",
+      "en": "Try doing it in their place",
+      "id": "Cobalah melakukannya sebagai gantinya"
+    },
+    {
+      "kanji": "自分はやらない人ほど",
+      "romaji": "Jibun wa yaranai hito hodo",
+      "en": "The more people do not do it themselves",
+      "id": "Makin orang tak melakukannya sendiri"
+    },
+    {
+      "kanji": "口だけだね",
+      "romaji": "Kuchi dake da ne",
+      "en": "Are all talk",
+      "id": "Hanyalah omong kosong"
+    },
+    {
+      "kanji": "経験しなきゃ",
+      "romaji": "Keiken shinakya",
+      "en": "Unless you experience it",
+      "id": "Bila tak mengalaminya"
+    },
+    {
+      "kanji": "本当のことはわからない",
+      "romaji": "Hontou no koto wa wakaranai",
+      "en": "You do not understand the real thing",
+      "id": "Kau takkan paham yang sebenarnya"
+    },
+    {
+      "kanji": "せめて想像してみて",
+      "romaji": "Semete souzou shite mite",
+      "en": "At least try to imagine",
+      "id": "Setidaknya coba bayangkan"
+    },
+    {
+      "kanji": "比べられない どれも",
+      "romaji": "Kuraberarenai dore mo",
+      "en": "They cannot be compared, each one",
+      "id": "Tak bisa dibandingkan, semuanya"
+    },
+    {
+      "kanji": "みんな大変だから",
+      "romaji": "Minna taihen dakara",
+      "en": "Is hard for everyone",
+      "id": "Berat bagi semua orang"
+    },
+    {
+      "kanji": "そばにいる あなたが今",
+      "romaji": "Soba ni iru anata ga ima",
+      "en": "You who are beside me now",
+      "id": "Kau yang ada di sisiku kini"
+    },
+    {
+      "kanji": "言えない言葉に",
+      "romaji": "Ienai kotoba ni",
+      "en": "To the words you cannot say",
+      "id": "Pada kata yang tak terucap"
+    },
+    {
+      "kanji": "そっと気づいてあげたい",
+      "romaji": "Sotto kizuite agetai",
+      "en": "I want to gently notice them",
+      "id": "Ingin dengan lembut menyadarinya"
+    },
+    {
+      "kanji": "時には",
+      "romaji": "Toki ni wa",
+      "en": "Sometimes",
+      "id": "Sesekali"
+    },
+    {
+      "kanji": "愛してるや大好きの言葉より",
+      "romaji": "Aishiteru ya daisuki no kotoba yori",
+      "en": "More than words like I love you or I like you",
+      "id": "Lebih dari kata aku mencintaimu atau aku menyukaimu"
+    },
+    {
+      "kanji": "大切かもしれない",
+      "romaji": "Taisetsu kamoshirenai",
+      "en": "It might be more important",
+      "id": "Mungkin itu lebih berharga"
+    },
+    {
+      "kanji": "小さいことが重なると",
+      "romaji": "Chiisai koto ga kasanaru to",
+      "en": "When small things pile up",
+      "id": "Saat hal-hal kecil menumpuk"
+    },
+    {
+      "kanji": "大きくなりすぎて",
+      "romaji": "Ookiku nari sugite",
+      "en": "They grow too big",
+      "id": "Mereka menjadi terlalu besar"
+    },
+    {
+      "kanji": "小さいことを",
+      "romaji": "Chiisai koto o",
+      "en": "Just having small things",
+      "id": "Hal-hal kecil"
+    },
+    {
+      "kanji": "助けてもらえるだけで",
+      "romaji": "Tasukete moraeru dake de",
+      "en": "Helped by someone",
+      "id": "Dibantu oleh orang lain"
+    },
+    {
+      "kanji": "すごく救われるよ",
+      "romaji": "Sugoku sukuwareru yo",
+      "en": "Saves me so much",
+      "id": "Sangat menyelamatkanku"
+    },
+    {
+      "kanji": "その気持ちが嬉しくて",
+      "romaji": "Sono kimochi ga ureshikute",
+      "en": "That feeling makes me happy",
+      "id": "Perasaan itu membuatku bahagia"
+    },
+    {
+      "kanji": "嬉しくて嬉しくて Ah",
+      "romaji": "Ureshikute ureshikute Ah",
+      "en": "Happy, so happy, ah",
+      "id": "Bahagia, begitu bahagia, ah"
+    },
+    {
+      "kanji": "つらくて 苦しい時",
+      "romaji": "Tsurakute kurushii toki",
+      "en": "When it is hard and painful",
+      "id": "Saat berat dan sesak"
+    },
+    {
+      "kanji": "そばにいる人に",
+      "romaji": "Soba ni iru hito ni",
+      "en": "To the person beside you",
+      "id": "Pada orang yang ada di sisimu"
+    },
+    {
+      "kanji": "言ってみよう「助けて」って",
+      "romaji": "Itte miyou \"Tasukete\" tte",
+      "en": "Let us try saying \"Help me\"",
+      "id": "Mari coba katakan \"Tolong aku\""
+    },
+    {
+      "kanji": "時には",
+      "romaji": "Toki ni wa",
+      "en": "Sometimes",
+      "id": "Sesekali"
+    },
+    {
+      "kanji": "ありがとうやごめんねの言葉より",
+      "romaji": "Arigatou ya gomen ne no kotoba yori",
+      "en": "More than words like thank you or sorry",
+      "id": "Lebih dari kata terima kasih atau maaf"
+    },
+    {
+      "kanji": "大切だよ",
+      "romaji": "Taisetsu da yo",
+      "en": "They are important",
+      "id": "Itu berharga"
+    },
+    {
+      "kanji": "何気ない「手伝うよ」が",
+      "romaji": "Nanigenai \"Tetsudau yo\" ga",
+      "en": "Casual words like \"I'll help\"",
+      "id": "Kata santai \"Aku bantu\""
+    },
+    {
+      "kanji": "溢れますように",
+      "romaji": "Afuremasu you ni",
+      "en": "May they overflow",
+      "id": "Semoga melimpah"
+    },
+    {
+      "kanji": "笑顔がこぼれてく",
+      "romaji": "Egao ga koboreteku",
+      "en": "Smiles spill out",
+      "id": "Senyuman pun menetes"
+    },
+    {
+      "kanji": "時には 愛してるや",
+      "romaji": "Toki ni wa aishiteru ya",
+      "en": "Sometimes, more than I love you",
+      "id": "Sesekali, lebih dari aku mencintaimu"
+    },
+    {
+      "kanji": "大好きの言葉より",
+      "romaji": "Daisuki no kotoba yori",
+      "en": "Or I like you",
+      "id": "Atau aku menyukaimu"
+    },
+    {
+      "kanji": "大切かもしれない",
+      "romaji": "Taisetsu kamoshirenai",
+      "en": "It might be more important",
+      "id": "Mungkin itu lebih berharga"
+    },
+    {
+      "kanji": "支え合って 生きよう",
+      "romaji": "Sasaeatte ikiyou",
+      "en": "Let us live supporting each other",
+      "id": "Mari hidup saling menopang"
+    }
+  ]
+}
