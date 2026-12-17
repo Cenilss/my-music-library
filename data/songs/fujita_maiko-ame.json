@@ -1,0 +1,276 @@
+{
+  "slug": "fujita_maiko-ame",
+  "title": {
+    "kanji": "雨",
+    "romaji": "Ame",
+    "english": "Rain"
+  },
+  "artist": "Fujita Maiko",
+  "album": "忘れられない人",
+  "lines": [
+    {
+      "kanji": "地下鉄から外に出ると",
+      "romaji": "Chikatetsu kara soto ni deru to",
+      "en": "When I step out of the subway",
+      "id": "Saat keluar dari kereta bawah tanah"
+    },
+    {
+      "kanji": "やっぱり雨降り",
+      "romaji": "Yappari amefuri",
+      "en": "It is raining after all",
+      "id": "Ternyata hujan turun"
+    },
+    {
+      "kanji": "もう何日も",
+      "romaji": "Mou nannichi mo",
+      "en": "For many days now",
+      "id": "Sudah beberapa hari"
+    },
+    {
+      "kanji": "青空を見てない",
+      "romaji": "Aozora o mitenai",
+      "en": "I have not seen the blue sky",
+      "id": "Aku tak melihat langit biru"
+    },
+    {
+      "kanji": "日の落ちた駅には",
+      "romaji": "Hi no ochita eki ni wa",
+      "en": "At the station after sunset",
+      "id": "Di stasiun saat matahari terbenam"
+    },
+    {
+      "kanji": "帰りを急ぐ人の波",
+      "romaji": "Kaeri o isogu hito no nami",
+      "en": "A wave of people hurrying home",
+      "id": "Gelombang orang bergegas pulang"
+    },
+    {
+      "kanji": "踏切が上がり",
+      "romaji": "Fumikiri ga agari",
+      "en": "The crossing gate rises",
+      "id": "Palang perlintasan terangkat"
+    },
+    {
+      "kanji": "足早に渡った",
+      "romaji": "Ashibaya ni watatta",
+      "en": "I crossed quickly",
+      "id": "Aku menyeberang dengan cepat"
+    },
+    {
+      "kanji": "横断歩道の前",
+      "romaji": "Oudan hodou no mae",
+      "en": "In front of the crosswalk",
+      "id": "Di depan penyeberangan"
+    },
+    {
+      "kanji": "見覚えのある姿",
+      "romaji": "Mioboe no aru sugata",
+      "en": "A familiar figure",
+      "id": "Sosok yang kukenal"
+    },
+    {
+      "kanji": "メガネをかけていてもわかる",
+      "romaji": "Megane o kakete ite mo wakaru",
+      "en": "Even with glasses on, I can tell",
+      "id": "Meski berkacamata, aku tetap tahu"
+    },
+    {
+      "kanji": "会いたいと思っていたら",
+      "romaji": "Aitai to omotte itara",
+      "en": "If you are thinking you want to see someone",
+      "id": "Bila kau memikirkan ingin bertemu seseorang"
+    },
+    {
+      "kanji": "出会えるものなの？",
+      "romaji": "Deaeru mono na no?",
+      "en": "Can you meet them?",
+      "id": "Akankah bisa berjumpa?"
+    },
+    {
+      "kanji": "傘に当たる雨が強くなる",
+      "romaji": "Kasa ni ataru ame ga tsuyoku naru",
+      "en": "The rain hitting the umbrella grows stronger",
+      "id": "Hujan yang menghantam payung kian deras"
+    },
+    {
+      "kanji": "何度も忘れようとした",
+      "romaji": "Nando mo wasureyou to shita",
+      "en": "Many times I tried to forget",
+      "id": "Berkali-kali kucoba melupakan"
+    },
+    {
+      "kanji": "何度も打ち消すのに",
+      "romaji": "Nando mo uchikesu no ni",
+      "en": "Many times I denied it, and yet",
+      "id": "Berkali-kali kusangkal, namun"
+    },
+    {
+      "kanji": "気づけば探してた人",
+      "romaji": "Kizukeba sagashiteta hito",
+      "en": "Before I knew it, the person I was searching for",
+      "id": "Tanpa kusadari, orang yang kucari"
+    },
+    {
+      "kanji": "「用事がないのに",
+      "romaji": "\"Youji ga nai no ni",
+      "en": "\"Even though I have no business",
+      "id": "\"Meski tak ada keperluan"
+    },
+    {
+      "kanji": "電話しちゃだめだったかな」",
+      "romaji": "Denwa shicha dame datta ka na\"",
+      "en": "Was it wrong to call?\"",
+      "id": "Apakah salah menelepon?\""
+    },
+    {
+      "kanji": "あの一言から",
+      "romaji": "Ano hitokoto kara",
+      "en": "From that one word",
+      "id": "Sejak sepatah kata itu"
+    },
+    {
+      "kanji": "心が近づいた",
+      "romaji": "Kokoro ga chikazuita",
+      "en": "Our hearts drew closer",
+      "id": "Hati kita pun mendekat"
+    },
+    {
+      "kanji": "水族館までの坂道",
+      "romaji": "Suizokukan made no sakamichi",
+      "en": "The slope to the aquarium",
+      "id": "Jalan menanjak menuju akuarium"
+    },
+    {
+      "kanji": "落ち合った公園",
+      "romaji": "Ochiai tta kouen",
+      "en": "The park where we met up",
+      "id": "Taman tempat kita bertemu"
+    },
+    {
+      "kanji": "キスした駐車場",
+      "romaji": "Kisu shita chuushajou",
+      "en": "The parking lot where we kissed",
+      "id": "Tempat parkir tempat kita berciuman"
+    },
+    {
+      "kanji": "いつも雨が降ってた",
+      "romaji": "Itsumo ame ga futteta",
+      "en": "It was always raining",
+      "id": "Selalu saja hujan turun"
+    },
+    {
+      "kanji": "待っても待っても",
+      "romaji": "Matte mo matte mo",
+      "en": "No matter how long I waited",
+      "id": "Meski menunggu dan menunggu"
+    },
+    {
+      "kanji": "あなたが来ることはなかった",
+      "romaji": "Anata ga kuru koto wa nakatta",
+      "en": "You never came",
+      "id": "Kau tak pernah datang"
+    },
+    {
+      "kanji": "あの日の夜も雨だった",
+      "romaji": "Ano hi no yoru mo ame datta",
+      "en": "That night was rainy too",
+      "id": "Malam hari itu pun hujan"
+    },
+    {
+      "kanji": "会わないと決めてきたのに",
+      "romaji": "Awanai to kimete kita no ni",
+      "en": "Even though I had decided not to see you",
+      "id": "Meski telah kuputuskan takkan bertemu"
+    },
+    {
+      "kanji": "出会ってもいいの？",
+      "romaji": "Deatte mo ii no?",
+      "en": "Is it okay to meet?",
+      "id": "Bolehkah kita berjumpa?"
+    },
+    {
+      "kanji": "赤信号が青に変わった",
+      "romaji": "Akashingou ga ao ni kawatta",
+      "en": "The red light turned green",
+      "id": "Lampu merah berubah hijau"
+    },
+    {
+      "kanji": "今日が雨降りでよかった",
+      "romaji": "Kyou ga amefuri de yokatta",
+      "en": "I am glad it is raining today",
+      "id": "Bersyukur hari ini hujan"
+    },
+    {
+      "kanji": "傘で顔を隠して",
+      "romaji": "Kasa de kao o kakushite",
+      "en": "Hiding my face with the umbrella",
+      "id": "Menyembunyikan wajah di balik payung"
+    },
+    {
+      "kanji": "あなたの横 通り過ぎた",
+      "romaji": "Anata no yoko toorisugita",
+      "en": "I passed by your side",
+      "id": "Aku melewati sisi tubuhmu"
+    },
+    {
+      "kanji": "すれ違い 遠ざかってく",
+      "romaji": "Surechigai toozakatteku",
+      "en": "Passing each other, growing distant",
+      "id": "Berpapasan, lalu makin menjauh"
+    },
+    {
+      "kanji": "雨の中 二人",
+      "romaji": "Ame no naka futari",
+      "en": "In the rain, the two of us",
+      "id": "Di tengah hujan, kita berdua"
+    },
+    {
+      "kanji": "会いたいと思っていたら",
+      "romaji": "Aitai to omotte itara",
+      "en": "If you are thinking you want to see someone",
+      "id": "Bila kau memikirkan ingin bertemu seseorang"
+    },
+    {
+      "kanji": "出会えるものなの？",
+      "romaji": "Deaeru mono na no?",
+      "en": "Can you meet them?",
+      "id": "Akankah bisa berjumpa?"
+    },
+    {
+      "kanji": "傘に当たる雨が強くなる",
+      "romaji": "Kasa ni ataru ame ga tsuyoku naru",
+      "en": "The rain hitting the umbrella grows stronger",
+      "id": "Hujan yang menghantam payung kian deras"
+    },
+    {
+      "kanji": "何度も忘れようとした",
+      "romaji": "Nando mo wasureyou to shita",
+      "en": "Many times I tried to forget",
+      "id": "Berkali-kali kucoba melupakan"
+    },
+    {
+      "kanji": "何度も打ち消すのに",
+      "romaji": "Nando mo uchikesu no ni",
+      "en": "Many times I denied it, and yet",
+      "id": "Berkali-kali kusangkal, namun"
+    },
+    {
+      "kanji": "気づけば探してた人",
+      "romaji": "Kizukeba sagashiteta hito",
+      "en": "Before I knew it, the person I was searching for",
+      "id": "Tanpa kusadari, orang yang kucari"
+    },
+    {
+      "kanji": "振り返るから",
+      "romaji": "Furikaeru kara",
+      "en": "Because I turn around",
+      "id": "Karena aku menoleh"
+    },
+    {
+      "kanji": "振り返らないで",
+      "romaji": "Furikaeranai de",
+      "en": "Do not turn around",
+      "id": "Jangan menoleh"
+    }
+  ]
+}

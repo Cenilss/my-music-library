@@ -1,0 +1,240 @@
+{
+  "slug": "fujita_maiko-here",
+  "title": {
+    "kanji": "here",
+    "romaji": "here",
+    "english": "here"
+  },
+  "artist": "Fujita Maiko",
+  "album": "necessary",
+  "lines": [
+    {
+      "kanji": "恋も仕事も",
+      "romaji": "Koi mo shigoto mo",
+      "en": "Love and work too",
+      "id": "Cinta maupun pekerjaan"
+    },
+    {
+      "kanji": "しがみついて",
+      "romaji": "Shigamitsuite",
+      "en": "Clinging on",
+      "id": "Berpegang erat"
+    },
+    {
+      "kanji": "続けさせるものじゃ",
+      "romaji": "Tsuzukesaseru mono ja",
+      "en": "Are not things you force to continue",
+      "id": "Bukanlah hal yang dipaksakan untuk berlanjut"
+    },
+    {
+      "kanji": "ないのかもしれない",
+      "romaji": "Nai no kamoshirenai",
+      "en": "Perhaps",
+      "id": "Mungkin bukan"
+    },
+    {
+      "kanji": "運命や使命が",
+      "romaji": "Unmei ya shimei ga",
+      "en": "Fate and mission",
+      "id": "Takdir dan tugas"
+    },
+    {
+      "kanji": "きっとあって",
+      "romaji": "Kitto atte",
+      "en": "Surely exist",
+      "id": "Pasti ada"
+    },
+    {
+      "kanji": "本当の居場所を",
+      "romaji": "Hontou no ibasho o",
+      "en": "The true place where you belong",
+      "id": "Tempatmu yang sesungguhnya"
+    },
+    {
+      "kanji": "見つける旅をしてる",
+      "romaji": "Mitsukeru tabi o shiteru",
+      "en": "We are on a journey to find it",
+      "id": "Kita sedang dalam perjalanan menemukannya"
+    },
+    {
+      "kanji": "私がいることで",
+      "romaji": "Watashi ga iru koto de",
+      "en": "By my being there",
+      "id": "Dengan kehadiranku"
+    },
+    {
+      "kanji": "あなたが笑顔になれたなら",
+      "romaji": "Anata ga egao ni nareta nara",
+      "en": "If you were able to smile",
+      "id": "Bila kau bisa tersenyum"
+    },
+    {
+      "kanji": "私はきっと",
+      "romaji": "Watashi wa kitto",
+      "en": "I surely",
+      "id": "Aku pasti"
+    },
+    {
+      "kanji": "ここにいていいんだね",
+      "romaji": "Koko ni ite ii nda ne",
+      "en": "Am allowed to be here",
+      "id": "Boleh berada di sini"
+    },
+    {
+      "kanji": "好きでも気持ちは",
+      "romaji": "Suki demo kimochi wa",
+      "en": "Even if you love, feelings",
+      "id": "Meski mencintai, perasaan"
+    },
+    {
+      "kanji": "揺れるもの",
+      "romaji": "Yureru mono",
+      "en": "Do waver",
+      "id": "Bisa goyah"
+    },
+    {
+      "kanji": "でも乗り越えるたび",
+      "romaji": "Demo norikoeru tabi",
+      "en": "But every time you overcome it",
+      "id": "Namun tiap kali melewatinya"
+    },
+    {
+      "kanji": "絆が生まれるね",
+      "romaji": "Kizuna ga umareru ne",
+      "en": "A bond is born",
+      "id": "Ikatan pun terlahir"
+    },
+    {
+      "kanji": "いいところも",
+      "romaji": "Ii tokoro mo",
+      "en": "The good parts",
+      "id": "Sisi baiknya"
+    },
+    {
+      "kanji": "困るところも",
+      "romaji": "Komaru tokoro mo",
+      "en": "And the troublesome parts",
+      "id": "Dan sisi yang menyulitkan"
+    },
+    {
+      "kanji": "受け入れ合って",
+      "romaji": "Ukeire atte",
+      "en": "Accepting each other",
+      "id": "Saling menerima"
+    },
+    {
+      "kanji": "同じ船に乗ってる",
+      "romaji": "Onaji fune ni notteru",
+      "en": "We ride the same boat",
+      "id": "Kita menaiki perahu yang sama"
+    },
+    {
+      "kanji": "あなたがいることで",
+      "romaji": "Anata ga iru koto de",
+      "en": "By your being there",
+      "id": "Dengan kehadiranmu"
+    },
+    {
+      "kanji": "私は笑顔になれてるよ",
+      "romaji": "Watashi wa egao ni nareteru yo",
+      "en": "I am able to smile",
+      "id": "Aku mampu tersenyum"
+    },
+    {
+      "kanji": "あなたのままで",
+      "romaji": "Anata no mama de",
+      "en": "Just as you are",
+      "id": "Menjadi dirimu apa adanya"
+    },
+    {
+      "kanji": "ここにいてほしいんだ",
+      "romaji": "Koko ni ite hoshii nda",
+      "en": "I want you to be here",
+      "id": "Aku ingin kau ada di sini"
+    },
+    {
+      "kanji": "居場所って",
+      "romaji": "Ibasho tte",
+      "en": "A place to belong",
+      "id": "Tempat bernaung"
+    },
+    {
+      "kanji": "見つけたならきっとわかる",
+      "romaji": "Mitsuketa nara kitto wakaru",
+      "en": "Once you find it, you will surely know",
+      "id": "Bila sudah menemukannya, pasti kau tahu"
+    },
+    {
+      "kanji": "誰に教えられるでもなく",
+      "romaji": "Dare ni oshierareru demo naku",
+      "en": "Without being taught by anyone",
+      "id": "Tanpa diajari siapa pun"
+    },
+    {
+      "kanji": "心でわかるんだと思う",
+      "romaji": "Kokoro de wakaru nda to omou",
+      "en": "You understand it in your heart, I think",
+      "id": "Kau memahaminya di hati, kurasa"
+    },
+    {
+      "kanji": "私がいることで",
+      "romaji": "Watashi ga iru koto de",
+      "en": "By my being there",
+      "id": "Dengan kehadiranku"
+    },
+    {
+      "kanji": "あなたが笑顔になれたなら",
+      "romaji": "Anata ga egao ni nareta nara",
+      "en": "If you were able to smile",
+      "id": "Bila kau bisa tersenyum"
+    },
+    {
+      "kanji": "私はきっと",
+      "romaji": "Watashi wa kitto",
+      "en": "I surely",
+      "id": "Aku pasti"
+    },
+    {
+      "kanji": "ここにいていいんだね",
+      "romaji": "Koko ni ite ii nda ne",
+      "en": "Am allowed to be here",
+      "id": "Boleh berada di sini"
+    },
+    {
+      "kanji": "あなたがいることで",
+      "romaji": "Anata ga iru koto de",
+      "en": "By your being there",
+      "id": "Dengan kehadiranmu"
+    },
+    {
+      "kanji": "私は笑顔になれてるよ",
+      "romaji": "Watashi wa egao ni nareteru yo",
+      "en": "I am able to smile",
+      "id": "Aku mampu tersenyum"
+    },
+    {
+      "kanji": "あなたのままで",
+      "romaji": "Anata no mama de",
+      "en": "Just as you are",
+      "id": "Menjadi dirimu apa adanya"
+    },
+    {
+      "kanji": "ここにいてほしいんだ",
+      "romaji": "Koko ni ite hoshii nda",
+      "en": "I want you to be here",
+      "id": "Aku ingin kau ada di sini"
+    },
+    {
+      "kanji": "あなたのままで",
+      "romaji": "Anata no mama de",
+      "en": "Just as you are",
+      "id": "Menjadi dirimu apa adanya"
+    },
+    {
+      "kanji": "ここにいてほしいんだ",
+      "romaji": "Koko ni ite hoshii nda",
+      "en": "I want you to be here",
+      "id": "Aku ingin kau ada di sini"
+    }
+  ]
+}

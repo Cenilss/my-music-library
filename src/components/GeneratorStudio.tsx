@@ -21,10 +21,17 @@ import {
 import type { SongData, LyricLine } from "@/lib/songs";
 import ThemeToggle from "@/components/ThemeToggle";
 
-const AI_PROMPT_TEMPLATE = `Tolong terjemahkan lirik lagu Jepang berikut dan langsung keluarkan hasilnya dalam format JSON valid tanpa penjelasan tambahan atau markdown backtick. Untuk setiap baris (lines), sertakan key: "kanji", "romaji", "en" (English), dan "id" (Bahasa Indonesia yang puitis dan natural).
+const AI_PROMPT_TEMPLATE = `Tolong terjemahkan lirik lagu Jepang berikut dan langsung keluarkan hasilnya dalam format JSON valid tanpa penjelasan tambahan atau markdown backtick. Isi juga informasi metadata lagu (artist, album, title). Untuk setiap baris (lines), sertakan key: "kanji", "romaji", "en" (English), dan "id" (Bahasa Indonesia yang puitis dan natural).
 
 Gunakan struktur persis seperti ini:
 {
+  "artist": "Nama Penyanyi",
+  "album": "Nama Album (kosongkan string jika tidak tahu)",
+  "title": {
+    "kanji": "Judul Kanji",
+    "romaji": "Judul Romaji",
+    "english": "Judul English"
+  },
   "lines": [
     {
       "kanji": "...",
@@ -104,7 +111,6 @@ export default function GeneratorStudio({
     const trimmedArtist = artist.trim().toLowerCase();
     const unique = new Set<string>();
 
-    // Filter album berdasarkan penyanyi yang sedang diisi
     if (trimmedArtist) {
       existingSongs.forEach((s) => {
         if (
@@ -117,7 +123,6 @@ export default function GeneratorStudio({
       });
     }
 
-    // Fallback: tampilkan semua album jika input penyanyi kosong atau penyanyi baru belum punya album
     if (unique.size === 0) {
       existingSongs.forEach((s) => {
         if (s.album && s.album.trim()) {
@@ -128,6 +133,34 @@ export default function GeneratorStudio({
 
     return Array.from(unique).sort((a, b) => a.localeCompare(b));
   }, [existingSongs, artist]);
+
+  const duplicateSong = useMemo(() => {
+    const trimmedArtist = artist.trim().toLowerCase();
+    const trimmedKanji = titleKanji.trim().toLowerCase();
+    const trimmedRomaji = titleRomaji.trim().toLowerCase();
+    const trimmedSlug = slug.trim().toLowerCase();
+
+    if (!trimmedArtist && !trimmedSlug) return null;
+
+    return (
+      existingSongs.find((s) => {
+        if (originalSlug && s.slug === originalSlug) return false;
+
+        if (trimmedSlug && s.slug.toLowerCase() === trimmedSlug) return true;
+
+        const sameArtist = s.artist.trim().toLowerCase() === trimmedArtist;
+        if (!sameArtist) return false;
+
+        const sameKanji =
+          trimmedKanji && s.title.kanji.trim().toLowerCase() === trimmedKanji;
+        const sameRomaji =
+          trimmedRomaji &&
+          s.title.romaji.trim().toLowerCase() === trimmedRomaji;
+
+        return Boolean(sameKanji || sameRomaji);
+      }) || null
+    );
+  }, [existingSongs, artist, titleKanji, titleRomaji, slug, originalSlug]);
 
   const fetchSongs = async () => {
     try {
@@ -197,12 +230,12 @@ export default function GeneratorStudio({
       const parsed = JSON.parse(cleaned);
 
       if (parsed.title) {
-        if (parsed.title.kanji) setTitleKanji(parsed.title.kanji);
-        if (parsed.title.romaji) setTitleRomaji(parsed.title.romaji);
-        if (parsed.title.english) setTitleEnglish(parsed.title.english);
+        if (parsed.title.kanji) setTitleKanji(String(parsed.title.kanji));
+        if (parsed.title.romaji) setTitleRomaji(String(parsed.title.romaji));
+        if (parsed.title.english) setTitleEnglish(String(parsed.title.english));
       }
-      if (parsed.artist) setArtist(parsed.artist);
-      if (parsed.album) setAlbum(parsed.album);
+      if (parsed.artist) setArtist(String(parsed.artist));
+      if (parsed.album) setAlbum(String(parsed.album));
 
       const importedLines = Array.isArray(parsed) ? parsed : parsed.lines;
       if (!Array.isArray(importedLines)) {
@@ -214,7 +247,7 @@ export default function GeneratorStudio({
       setShowJsonImport(false);
       setStatus({
         type: "success",
-        message: `Berhasil memuat ${importedLines.length} baris ke editor visual! Silakan cek dan perbaiki jika ada typo.`,
+        message: `Berhasil memuat metadata dan ${importedLines.length} baris ke editor visual!`,
       });
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : "JSON tidak valid";
@@ -244,6 +277,13 @@ export default function GeneratorStudio({
   };
 
   const handleSave = async () => {
+    if (duplicateSong) {
+      const proceed = window.confirm(
+        `Lagu "${duplicateSong.title.romaji}" oleh ${duplicateSong.artist} sudah pernah diupload. Tetap simpan dan timpa file yang ada?`
+      );
+      if (!proceed) return;
+    }
+
     setStatus(null);
     setSaving(true);
     try {
@@ -327,7 +367,10 @@ export default function GeneratorStudio({
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8 pb-24">
       <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
         <div className="flex items-center gap-3">
-          <Link className="p-2 rounded-lg border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-900" href="/">
+          <Link
+            className="p-2 rounded-lg border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-900"
+            href="/"
+          >
             <ArrowLeft className="w-4 h-4" />
           </Link>
           <div>
@@ -408,7 +451,7 @@ export default function GeneratorStudio({
             <span>{status.message}</span>
           </div>
           {status.type === "success" && slug && status.target !== "github" && (
-            <Link className="underline font-semibold shrink-0" href="{`/song/${slug}`}">
+            <Link className="underline font-semibold shrink-0" href={`/song/${slug}`}>
               Lihat Hasil →
             </Link>
           )}
@@ -445,7 +488,7 @@ export default function GeneratorStudio({
               rows={6}
               value={rawJsonInput}
               onChange={(e) => setRawJsonInput(e.target.value)}
-              placeholder='Tempel JSON dari AI di sini (contoh: { "lines": [ ... ] })'
+              placeholder='Tempel JSON dari AI di sini (termasuk artist, album, title, dan lines)'
               className="w-full p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 font-mono text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
             />
             <button
@@ -462,6 +505,27 @@ export default function GeneratorStudio({
       {/* Form Metadata Lagu */}
       <div className="p-5 sm:p-6 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/50 space-y-4 mb-8">
         <h2 className="font-bold text-base">Informasi Lagu</h2>
+
+        {/* Peringatan Duplikat */}
+        {duplicateSong && (
+          <div className="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/80 text-amber-800 dark:text-amber-200 text-xs sm:text-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="flex items-start gap-2">
+              <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-amber-600 dark:text-amber-400" />
+              <span>
+                Lagu <strong>{duplicateSong.title.romaji}</strong> ({duplicateSong.title.kanji}) oleh{" "}
+                <strong>{duplicateSong.artist}</strong> sudah pernah diupload!
+              </span>
+            </div>
+            <button
+              type="button"
+              onClick={() => setSelectedSlug(duplicateSong.slug)}
+              className="shrink-0 px-3 py-1.5 rounded-lg bg-amber-600 text-white text-xs font-medium hover:bg-amber-700 transition-colors"
+            >
+              Buka untuk Edit
+            </button>
+          </div>
+        )}
+
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {/* Penyanyi */}
           <div>

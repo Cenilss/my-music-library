@@ -2,93 +2,78 @@ import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
 import { getAllSongs } from "@/lib/songs";
-import { getAuthenticatedUser, isLocalDev } from "@/lib/auth";
-import {
-  deleteSongFromGitHub,
-  fetchAllSongsFromGitHub,
-  upsertSongToGitHub,
-} from "@/lib/github";
+import { getAuthenticatedUser } from "@/lib/auth";
 
 export const dynamic = "force-dynamic";
 
-const songsDirectory = path.join(process.cwd(), "data/songs");
+const SONGS_DIR = path.join(process.cwd(), "data", "songs");
 
 export async function GET() {
-  const auth = getAuthenticatedUser();
-  if (!auth.authorized) {
-    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-  }
-
-  // Di Vercel, ambil daftar lagu terbaru langsung dari GitHub agar perubahan langsung terlihat
-  if (!isLocalDev()) {
-    const ghSongs = await fetchAllSongsFromGitHub();
-    if (ghSongs) {
-      return NextResponse.json({ songs: ghSongs, source: "github" });
+  try {
+    if (!fs.existsSync(SONGS_DIR)) {
+      fs.mkdirSync(SONGS_DIR, { recursive: true });
     }
-  }
-
-  const songs = getAllSongs();
-  return NextResponse.json({ songs, source: "local" });
-}
-
-export async function POST(request: Request) {
-  const auth = getAuthenticatedUser();
-  if (!auth.authorized) {
+    const songs = getAllSongs();
+    return NextResponse.json({ songs });
+  } catch (err) {
+    console.error("GET /api/songs error:", err);
     return NextResponse.json(
-      { error: "Akses ditolak. Silakan login dengan akun GitHub pemilik." },
-      { status: 401 }
+      { error: err instanceof Error ? err.message : "Gagal membaca daftar lagu" },
+      { status: 500 }
     );
   }
+}
 
+export async function POST(req: Request) {
   try {
-    const body = await request.json();
-    const { slug, title, artist, album, lines, originalSlug } = body;
+    const auth = getAuthenticatedUser();
+    if (!auth.authorized) {
+      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
+
+    const body = await req.json();
+    const { slug, originalSlug, title, artist, album, lines } = body;
 
     if (!slug || !title?.kanji || !title?.romaji || !artist || !Array.isArray(lines)) {
       return NextResponse.json(
-        { error: "Nama file, Judul Kanji, Judul Romaji, Penyanyi, dan Lines wajib diisi." },
+        { error: "Data lagu belum lengkap (slug, title, artist, lines wajib diisi)." },
         { status: 400 }
       );
     }
 
-    const cleanSlug = slug
+    const cleanSlug = String(slug)
       .toLowerCase()
       .trim()
-      .replace(/\.json$/i, "")
       .replace(/[^a-z0-9_-]+/g, "_")
-      .replace(/^[_-]+|[_-]+$/g, "");
+      .replace(/^_+|_+$/g, "");
 
-    if (!cleanSlug) {
-      return NextResponse.json({ error: "Nama file tidak valid." }, { status: 400 });
-    }
-
-    const songPayload = {
+    const payload = {
       slug: cleanSlug,
       title: {
-        kanji: title.kanji.trim(),
-        romaji: title.romaji.trim(),
-        english: title.english?.trim() || "",
+        kanji: String(title.kanji).trim(),
+        romaji: String(title.romaji).trim(),
+        english: title.english ? String(title.english).trim() : "",
       },
-      artist: artist.trim(),
-      album: album?.trim() || "",
+      artist: String(artist).trim(),
+      album: album ? String(album).trim() : "",
       lines,
     };
 
-    // MODE 1: Localhost -> Tulis langsung ke folder data/songs/
-    if (isLocalDev()) {
-      if (!fs.existsSync(songsDirectory)) {
-        fs.mkdirSync(songsDirectory, { recursive: true });
+    if (auth.mode === "local") {
+      if (!fs.existsSync(SONGS_DIR)) {
+        fs.mkdirSync(SONGS_DIR, { recursive: true });
       }
 
+      // Jika sedang rename slug saat edit, hapus file lama
       if (originalSlug && originalSlug !== cleanSlug) {
-        const oldPath = path.join(songsDirectory, `${originalSlug}.json`);
+        const oldPath = path.join(SONGS_DIR, `${originalSlug}.json`);
         if (fs.existsSync(oldPath)) {
           fs.unlinkSync(oldPath);
         }
       }
 
-      const filePath = path.join(songsDirectory, `${cleanSlug}.json`);
-      fs.writeFileSync(filePath, JSON.stringify(songPayload, null, 2), "utf8");
+      const filePath = path.join(SONGS_DIR, `${cleanSlug}.json`);
+      fs.writeFileSync(filePath, JSON.stringify(payload, null, 2), "utf-8");
 
       return NextResponse.json({
         success: true,
@@ -97,45 +82,16 @@ export async function POST(request: Request) {
       });
     }
 
-    // MODE 2: Production (Vercel) -> Commit langsung ke Repository GitHub
-    await upsertSongToGitHub(songPayload, originalSlug);
-
-    return NextResponse.json({
-      success: true,
-      slug: cleanSlug,
-      target: "github",
-    });
-  } catch (error: unknown) {
-    const message = error instanceof Error ? error.message : "Terjadi kesalahan saat menyimpan file";
-    return NextResponse.json({ error: message }, { status: 500 });
-  }
-}
-
-export async function DELETE(request: Request) {
-  const auth = getAuthenticatedUser();
-  if (!auth.authorized) {
-    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-  }
-
-  try {
-    const { searchParams } = new URL(request.url);
-    const slug = searchParams.get("slug");
-    if (!slug) {
-      return NextResponse.json({ error: "Slug diperlukan" }, { status: 400 });
-    }
-
-    if (isLocalDev()) {
-      const filePath = path.join(songsDirectory, `${slug}.json`);
-      if (fs.existsSync(filePath)) {
-        fs.unlinkSync(filePath);
-      }
-      return NextResponse.json({ success: true, target: "local" });
-    }
-
-    await deleteSongFromGitHub(slug);
-    return NextResponse.json({ success: true, target: "github" });
-  } catch (error: unknown) {
-    const message = error instanceof Error ? error.message : "Gagal menghapus file";
-    return NextResponse.json({ error: message }, { status: 500 });
+    // Jika di Vercel (mode github), sesuaikan dengan helper GitHub yang ada di src/lib/github.ts
+    return NextResponse.json(
+      { error: "Mode GitHub sync belum dihubungkan di route ini." },
+      { status: 501 }
+    );
+  } catch (err) {
+    console.error("POST /api/songs error:", err);
+    return NextResponse.json(
+      { error: err instanceof Error ? err.message : "Gagal menyimpan lagu" },
+      { status: 500 }
+    );
   }
 }

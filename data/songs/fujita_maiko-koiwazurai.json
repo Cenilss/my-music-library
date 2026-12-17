@@ -1,0 +1,264 @@
+{
+  "slug": "fujita_maiko-koiwazurai",
+  "title": {
+    "kanji": "恋煩い",
+    "romaji": "Koiwazurai",
+    "english": "Lovesickness"
+  },
+  "artist": "Fujita Maiko",
+  "album": "one way",
+  "lines": [
+    {
+      "kanji": "雲の切れ間",
+      "romaji": "Kumo no kirema",
+      "en": "A break in the clouds",
+      "id": "Celah di antara awan"
+    },
+    {
+      "kanji": "消えそうな三日月",
+      "romaji": "Kiesou na mikazuki",
+      "en": "A crescent moon about to vanish",
+      "id": "Bulan sabit yang hampir lenyap"
+    },
+    {
+      "kanji": "木々たちが",
+      "romaji": "Kigitachi ga",
+      "en": "The trees",
+      "id": "Pepohonan"
+    },
+    {
+      "kanji": "ザワザワ音を立てる",
+      "romaji": "Zawazawa oto o tateru",
+      "en": "Rustle noisily",
+      "id": "Berdesir gaduh"
+    },
+    {
+      "kanji": "来るか来ないか",
+      "romaji": "Kuru ka konai ka",
+      "en": "Whether you come or not",
+      "id": "Datang atau tidak"
+    },
+    {
+      "kanji": "わからない人を",
+      "romaji": "Wakaranai hito o",
+      "en": "A person I cannot understand",
+      "id": "Seseorang yang tak kupahami"
+    },
+    {
+      "kanji": "どうして私は",
+      "romaji": "Doushite watashi wa",
+      "en": "Why do I",
+      "id": "Mengapa aku"
+    },
+    {
+      "kanji": "待ってしまうんだろう",
+      "romaji": "Matte shimau ndarou",
+      "en": "End up waiting",
+      "id": "Akhirnya menunggu"
+    },
+    {
+      "kanji": "どんな時もつい「いいよ」って",
+      "romaji": "Donna toki mo tsui \"ii yo\" tte",
+      "en": "Always, I end up saying \"it's okay\"",
+      "id": "Selalu saja kubilang \"tak apa\""
+    },
+    {
+      "kanji": "遠慮しちゃう よくない癖",
+      "romaji": "Enryo shichau yokunai kuse",
+      "en": "Holding back, a bad habit",
+      "id": "Menahan diri, kebiasaan buruk"
+    },
+    {
+      "kanji": "「よくないだろ」って",
+      "romaji": "\"Yokunai daro\" tte",
+      "en": "That \"that's not good\"",
+      "id": "Bahwa \"itu tak baik\""
+    },
+    {
+      "kanji": "気づいてくれた",
+      "romaji": "Kizuite kureta",
+      "en": "You noticed for me",
+      "id": "Kau menyadarinya untukku"
+    },
+    {
+      "kanji": "あなたはみんなに優しい人だから",
+      "romaji": "Anata wa minna ni yasashii hito dakara",
+      "en": "Because you are kind to everyone",
+      "id": "Karena kau baik pada semua orang"
+    },
+    {
+      "kanji": "それが好きで それが苦しくて ha...",
+      "romaji": "Sore ga suki de sore ga kurushikute ha...",
+      "en": "I love that, and it hurts, ha...",
+      "id": "Aku menyukai itu, dan itu menyakitkan, ha..."
+    },
+    {
+      "kanji": "あなたはみんなに優しい人なのに",
+      "romaji": "Anata wa minna ni yasashii hito na no ni",
+      "en": "Even though you are kind to everyone",
+      "id": "Meski kau baik pada semua orang"
+    },
+    {
+      "kanji": "私にだけだって 思いたくて",
+      "romaji": "Watashi ni dake datte omoitakute",
+      "en": "I want to believe it is only for me",
+      "id": "Ingin kupikir itu hanya untukku"
+    },
+    {
+      "kanji": "切ないよ",
+      "romaji": "Setsunai yo",
+      "en": "It aches",
+      "id": "Terasa pedih"
+    },
+    {
+      "kanji": "あなたはまた",
+      "romaji": "Anata wa mata",
+      "en": "You again",
+      "id": "Kau lagi"
+    },
+    {
+      "kanji": "悪気なく他の子の",
+      "romaji": "Warugi naku hoka no ko no",
+      "en": "Without malice, about another girl",
+      "id": "Tanpa niat buruk, tentang gadis lain"
+    },
+    {
+      "kanji": "話をするね",
+      "romaji": "Hanashi o suru ne",
+      "en": "You talk",
+      "id": "Kau bicarakan"
+    },
+    {
+      "kanji": "聞きたくないよ",
+      "romaji": "Kikitakunai yo",
+      "en": "I do not want to hear it",
+      "id": "Aku tak ingin mendengarnya"
+    },
+    {
+      "kanji": "泣きそうなのを",
+      "romaji": "Nakisou na no o",
+      "en": "That I am about to cry",
+      "id": "Bahwa aku hampir menangis"
+    },
+    {
+      "kanji": "隠して笑って",
+      "romaji": "Kakushite waratte",
+      "en": "Hiding it and smiling",
+      "id": "Kusembunyikan dan tersenyum"
+    },
+    {
+      "kanji": "聞けるほど",
+      "romaji": "Kikeru hodo",
+      "en": "Enough to listen",
+      "id": "Sampai mampu mendengar"
+    },
+    {
+      "kanji": "心 大きくないよ",
+      "romaji": "Kokoro ookiku nai yo",
+      "en": "My heart is not that big",
+      "id": "Hatiku tidak sebesar itu"
+    },
+    {
+      "kanji": "傷つくから 頭にくる",
+      "romaji": "Kizutsuku kara atama ni kuru",
+      "en": "Because it hurts, I get angry",
+      "id": "Karena terluka, aku jadi kesal"
+    },
+    {
+      "kanji": "淋しいから 避けたくなる",
+      "romaji": "Sabishii kara saketaku naru",
+      "en": "Because I am lonely, I want to avoid it",
+      "id": "Karena sepi, aku ingin menghindar"
+    },
+    {
+      "kanji": "言えたらこんなに歯がゆくないよ",
+      "romaji": "Ietara konna ni hagayui nai yo",
+      "en": "If I could say it, I would not be this frustrated",
+      "id": "Bila mampu mengatakannya, takkan sesak begini"
+    },
+    {
+      "kanji": "あなたを忘れて過ごすと決めたのに",
+      "romaji": "Anata o wasurete sugosu to kimeta no ni",
+      "en": "Even though I decided to live forgetting you",
+      "id": "Meski telah kuputuskan menjalani hari dengan melupakanmu"
+    },
+    {
+      "kanji": "忘れられるはずもなくて また ha...",
+      "romaji": "Wasurerareru hazu mo nakute mata ha...",
+      "en": "There is no way I could forget, and again, ha...",
+      "id": "Tak mungkin mampu melupakan, dan lagi, ha..."
+    },
+    {
+      "kanji": "あなたを忘れて過ごすと決めるほど",
+      "romaji": "Anata o wasurete sugosu to kimete ru hodo",
+      "en": "The more I decide to live forgetting you",
+      "id": "Semakin kuputuskan menjalani hari dengan melupakanmu"
+    },
+    {
+      "kanji": "好きになりすぎたの 恋煩い",
+      "romaji": "Suki ni nari sugita no koiwazurai",
+      "en": "The more I have loved you too much, lovesickness",
+      "id": "Semakin aku mencintaimu terlalu dalam, penyakit cinta"
+    },
+    {
+      "kanji": "苦しいよ",
+      "romaji": "Kurushii yo",
+      "en": "It is painful",
+      "id": "Terasa menyakitkan"
+    },
+    {
+      "kanji": "いつでも行くのに",
+      "romaji": "Itsudemo iku no ni",
+      "en": "Even though I always go",
+      "id": "Meski selalu pergi"
+    },
+    {
+      "kanji": "消えない 声 笑顔",
+      "romaji": "Kienai koe egao",
+      "en": "Your voice and smile do not fade",
+      "id": "Suara dan senyummu tak mau hilang"
+    },
+    {
+      "kanji": "あなたはみんなに優しい人だから",
+      "romaji": "Anata wa minna ni yasashii hito dakara",
+      "en": "Because you are kind to everyone",
+      "id": "Karena kau baik pada semua orang"
+    },
+    {
+      "kanji": "それが好きで それが苦しくて ha...",
+      "romaji": "Sore ga suki de sore ga kurushikute ha...",
+      "en": "I love that, and it hurts, ha...",
+      "id": "Aku menyukai itu, dan itu menyakitkan, ha..."
+    },
+    {
+      "kanji": "あなたはみんなに優しい人なのに",
+      "romaji": "Anata wa minna ni yasashii hito na no ni",
+      "en": "Even though you are kind to everyone",
+      "id": "Meski kau baik pada semua orang"
+    },
+    {
+      "kanji": "私にだけだって 思いたくて",
+      "romaji": "Watashi ni dake datte omoitakute",
+      "en": "I want to believe it is only for me",
+      "id": "Ingin kupikir itu hanya untukku"
+    },
+    {
+      "kanji": "切ないよ",
+      "romaji": "Setsunai yo",
+      "en": "It aches",
+      "id": "Terasa pedih"
+    },
+    {
+      "kanji": "私にだけだって 思いたくて",
+      "romaji": "Watashi ni dake datte omoitakute",
+      "en": "I want to believe it is only for me",
+      "id": "Ingin kupikir itu hanya untukku"
+    },
+    {
+      "kanji": "泣いてるよ",
+      "romaji": "Naiteru yo",
+      "en": "I am crying",
+      "id": "Aku menangis"
+    }
+  ]
+}

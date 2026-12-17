@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { getAllSongs, getSongBySlug } from "@/lib/songs";
 import { getAuthenticatedUser } from "@/lib/auth";
-import LyricViewer from "@/components/LyricViewer";
+import LyricsViewer from "../../../components/LyricsViewer";
 
 export const dynamic = "force-dynamic";
 
@@ -29,5 +29,5 @@ export default function SongDetailPage({ params }: { params: { slug: string } })
 
   const auth = getAuthenticatedUser();
 
-  return <LyricViewer song={song} canEdit={auth.authorized} />;
+  return <LyricsViewer song={song} canEdit={auth.authorized} />;
 }
