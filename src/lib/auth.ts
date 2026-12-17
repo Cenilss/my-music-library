@@ -7,10 +7,15 @@ export interface AuthStatus {
   authorized: boolean;
   mode: "local" | "github" | "unauthenticated";
   username: string;
+  avatar_url?: string;
+  name?: string;
 }
 
 export interface SessionPayload {
-  username: string;
+  login?: string;
+  username?: string;
+  avatar_url?: string;
+  name?: string | null;
   accessToken?: string;
   exp?: number;
 }
@@ -18,6 +23,7 @@ export interface SessionPayload {
 export function encodeSessionToken(payload: SessionPayload): string {
   const data: SessionPayload = {
     ...payload,
+    username: payload.username || payload.login,
     exp: payload.exp ?? Date.now() + 1000 * 60 * 60 * 24 * 7, // 7 hari
   };
   return Buffer.from(JSON.stringify(data), "utf-8").toString("base64url");
@@ -53,15 +59,19 @@ export function getAuthenticatedUser(): AuthStatus {
       Buffer.from(session, "base64url").toString("utf-8")
     ) as SessionPayload;
 
+    const userLogin = parsed.login || parsed.username || "";
+
     if (
-      parsed.username &&
-      parsed.username.toLowerCase() === allowedUser &&
+      userLogin &&
+      userLogin.toLowerCase() === allowedUser &&
       (!parsed.exp || Date.now() < parsed.exp)
     ) {
       return {
         authorized: true,
         mode: "github",
-        username: parsed.username,
+        username: userLogin,
+        avatar_url: parsed.avatar_url,
+        name: parsed.name ?? undefined,
       };
     }
   } catch {
