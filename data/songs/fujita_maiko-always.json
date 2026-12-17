@@ -1,0 +1,324 @@
+{
+  "slug": "fujita_maiko-always",
+  "title": {
+    "kanji": "always",
+    "romaji": "always",
+    "english": "always"
+  },
+  "artist": "Fujita Maiko",
+  "album": "Color",
+  "lines": [
+    {
+      "kanji": "涙 流した日もあった",
+      "romaji": "Namida nagashita hi mo atta",
+      "en": "There were days I shed tears",
+      "id": "Ada hari saat kuteteskan air mata"
+    },
+    {
+      "kanji": "だけどあなたがいたから",
+      "romaji": "Dakedo anata ga ita kara",
+      "en": "But because you were there",
+      "id": "Namun karena kau ada"
+    },
+    {
+      "kanji": "笑顔を見せられたの",
+      "romaji": "Egao o miserareta no",
+      "en": "I was able to show a smile",
+      "id": "Aku mampu memperlihatkan senyuman"
+    },
+    {
+      "kanji": "歩き出せない日もあった",
+      "romaji": "Arukidasenai hi mo atta",
+      "en": "There were days I could not start walking",
+      "id": "Ada hari saat tak mampu melangkah"
+    },
+    {
+      "kanji": "だけど あなたの声が",
+      "romaji": "Dakedo anata no koe ga",
+      "en": "But your voice",
+      "id": "Namun suaramu"
+    },
+    {
+      "kanji": "聞こえた 聞こえたよ",
+      "romaji": "Kikoeta kikoeta yo",
+      "en": "I heard it, I heard it",
+      "id": "Terdengar, terdengar"
+    },
+    {
+      "kanji": "春の木漏れ日みたい 温かい優しさ",
+      "romaji": "Haru no komorebi mitai atatakai yasashisa",
+      "en": "Like spring sunlight through the leaves, a warm gentleness",
+      "id": "Bagai cahaya matahari musim semi menembus dedaunan, kelembutan yang hangat"
+    },
+    {
+      "kanji": "夏の爽やかな風みたい 力くれる",
+      "romaji": "Natsu no sawayaka na kaze mitai chikara kureru",
+      "en": "Like a refreshing summer wind, it gives me strength",
+      "id": "Bagai angin musim panas yang segar, memberi kekuatan"
+    },
+    {
+      "kanji": "移り変わる時の中で",
+      "romaji": "Utsurikawaru toki no naka de",
+      "en": "In the midst of changing times",
+      "id": "Di tengah waktu yang berganti"
+    },
+    {
+      "kanji": "変わらないものがあった",
+      "romaji": "Kawaranai mono ga atta",
+      "en": "There was something that did not change",
+      "id": "Ada sesuatu yang tak berubah"
+    },
+    {
+      "kanji": "いつも いつも いつも",
+      "romaji": "Itsumo itsumo itsumo",
+      "en": "Always, always, always",
+      "id": "Selalu, selalu, selalu"
+    },
+    {
+      "kanji": "あなたは見つめていて",
+      "romaji": "Anata wa mitsumete ite",
+      "en": "You were watching over me",
+      "id": "Kau selalu menatapku"
+    },
+    {
+      "kanji": "くれてたんだね",
+      "romaji": "Kureteta nda ne",
+      "en": "You were doing so for me",
+      "id": "Kau melakukan itu untukku"
+    },
+    {
+      "kanji": "私に出会ってくれて",
+      "romaji": "Watashi ni deatte kurete",
+      "en": "For meeting me",
+      "id": "Karena berjumpa denganku"
+    },
+    {
+      "kanji": "ありがとう",
+      "romaji": "Arigatou",
+      "en": "Thank you",
+      "id": "Terima kasih"
+    },
+    {
+      "kanji": "いつも いつも いつも",
+      "romaji": "Itsumo itsumo itsumo",
+      "en": "Always, always, always",
+      "id": "Selalu, selalu, selalu"
+    },
+    {
+      "kanji": "私はあなたに",
+      "romaji": "Watashi wa anata ni",
+      "en": "I was, by you",
+      "id": "Aku, olehmu"
+    },
+    {
+      "kanji": "愛されていたんだね",
+      "romaji": "Aisarete ita nda ne",
+      "en": "Being loved",
+      "id": "Telah dicintai"
+    },
+    {
+      "kanji": "私を見つけてくれて",
+      "romaji": "Watashi o mitsukete kurete",
+      "en": "For finding me",
+      "id": "Karena menemukanku"
+    },
+    {
+      "kanji": "ありがとう",
+      "romaji": "Arigatou",
+      "en": "Thank you",
+      "id": "Terima kasih"
+    },
+    {
+      "kanji": "心 揺らいだ日もあった",
+      "romaji": "Kokoro yuraida hi mo atta",
+      "en": "There were days my heart wavered",
+      "id": "Ada hari saat hatiku goyah"
+    },
+    {
+      "kanji": "だけどあなたが代わりに",
+      "romaji": "Dakedo anata ga kawari ni",
+      "en": "But you, in my place",
+      "id": "Namun kau, sebagai gantinya"
+    },
+    {
+      "kanji": "信じてくれたんだね",
+      "romaji": "Shinjite kureta nda ne",
+      "en": "Believed in me",
+      "id": "Memercayaiku"
+    },
+    {
+      "kanji": "弱さ隠した日もあった",
+      "romaji": "Yowasa kakushita hi mo atta",
+      "en": "There were days I hid my weakness",
+      "id": "Ada hari saat kusembunyikan kelemahanku"
+    },
+    {
+      "kanji": "だけど あなたは全部",
+      "romaji": "Dakedo anata wa zenbu",
+      "en": "But you understood everything",
+      "id": "Namun kau memahami semuanya"
+    },
+    {
+      "kanji": "わかってくれていたね",
+      "romaji": "Wakatte kurete ita ne",
+      "en": "You understood it all",
+      "id": "Kau mengertinya semua"
+    },
+    {
+      "kanji": "秋の空みたい どこか懐かしくなる",
+      "romaji": "Aki no sora mitai dokoka natsukashiku naru",
+      "en": "Like the autumn sky, it makes me feel nostalgic somehow",
+      "id": "Bagai langit musim gugur, entah kenapa membuatku rindu"
+    },
+    {
+      "kanji": "冬を越えるたんぽぽみたい その強さで",
+      "romaji": "Fuyu o koeru tanpopo mitai sono tsuyosa de",
+      "en": "Like a dandelion that survives winter, with that strength",
+      "id": "Bagai dandelion yang melewati musim dingin, dengan kekuatan itu"
+    },
+    {
+      "kanji": "これからも一緒に",
+      "romaji": "Kore kara mo issho ni",
+      "en": "From now on too, together",
+      "id": "Ke depannya pun, bersama"
+    },
+    {
+      "kanji": "歩いてくれたら どこまでも",
+      "romaji": "Aruite kuretara doko made mo",
+      "en": "If you walk with me, anywhere",
+      "id": "Bila kau berjalan bersamaku, ke mana pun"
+    },
+    {
+      "kanji": "いつも いつも いつも",
+      "romaji": "Itsumo itsumo itsumo",
+      "en": "Always, always, always",
+      "id": "Selalu, selalu, selalu"
+    },
+    {
+      "kanji": "私はあなたを",
+      "romaji": "Watashi wa anata o",
+      "en": "I, at you",
+      "id": "Aku, padamu"
+    },
+    {
+      "kanji": "見つめているから",
+      "romaji": "Mitsumete iru kara",
+      "en": "Will keep watching",
+      "id": "Akan terus menatapmu"
+    },
+    {
+      "kanji": "あなたに出会えたことが",
+      "romaji": "Anata ni deaeta koto ga",
+      "en": "That I could meet you",
+      "id": "Bahwa aku bisa berjumpa denganmu"
+    },
+    {
+      "kanji": "宝物",
+      "romaji": "Takaramono",
+      "en": "Is my treasure",
+      "id": "Adalah harta karunku"
+    },
+    {
+      "kanji": "いつも いつも いつも",
+      "romaji": "Itsumo itsumo itsumo",
+      "en": "Always, always, always",
+      "id": "Selalu, selalu, selalu"
+    },
+    {
+      "kanji": "あなたが私を",
+      "romaji": "Anata ga watashi o",
+      "en": "You make me",
+      "id": "Kau membuatku"
+    },
+    {
+      "kanji": "輝かせるんだよ",
+      "romaji": "Kagayakaseru nda yo",
+      "en": "Shine",
+      "id": "Bersinar"
+    },
+    {
+      "kanji": "気づいた この気持ちが",
+      "romaji": "Kizuita kono kimochi ga",
+      "en": "I realized, this feeling",
+      "id": "Kusadari, perasaan ini"
+    },
+    {
+      "kanji": "宝物",
+      "romaji": "Takaramono",
+      "en": "Is my treasure",
+      "id": "Adalah harta karunku"
+    },
+    {
+      "kanji": "いつも いつも いつも",
+      "romaji": "Itsumo itsumo itsumo",
+      "en": "Always, always, always",
+      "id": "Selalu, selalu, selalu"
+    },
+    {
+      "kanji": "あなたは見つめていて",
+      "romaji": "Anata wa mitsumete ite",
+      "en": "You were watching over me",
+      "id": "Kau selalu menatapku"
+    },
+    {
+      "kanji": "くれてたんだね",
+      "romaji": "Kureteta nda ne",
+      "en": "You were doing so for me",
+      "id": "Kau melakukan itu untukku"
+    },
+    {
+      "kanji": "私に出会ってくれて",
+      "romaji": "Watashi ni deatte kurete",
+      "en": "For meeting me",
+      "id": "Karena berjumpa denganku"
+    },
+    {
+      "kanji": "ありがとう",
+      "romaji": "Arigatou",
+      "en": "Thank you",
+      "id": "Terima kasih"
+    },
+    {
+      "kanji": "いつも いつも いつも",
+      "romaji": "Itsumo itsumo itsumo",
+      "en": "Always, always, always",
+      "id": "Selalu, selalu, selalu"
+    },
+    {
+      "kanji": "私はあなたに",
+      "romaji": "Watashi wa anata ni",
+      "en": "I was, by you",
+      "id": "Aku, olehmu"
+    },
+    {
+      "kanji": "愛されていたんだね",
+      "romaji": "Aisarete ita nda ne",
+      "en": "Being loved",
+      "id": "Telah dicintai"
+    },
+    {
+      "kanji": "私を見つけてくれて",
+      "romaji": "Watashi o mitsukete kurete",
+      "en": "For finding me",
+      "id": "Karena menemukanku"
+    },
+    {
+      "kanji": "ありがとう",
+      "romaji": "Arigatou",
+      "en": "Thank you",
+      "id": "Terima kasih"
+    },
+    {
+      "kanji": "私を選んでくれて",
+      "romaji": "Watashi o erande kurete",
+      "en": "For choosing me",
+      "id": "Karena memilihku"
+    },
+    {
+      "kanji": "ありがとう",
+      "romaji": "Arigatou",
+      "en": "Thank you",
+      "id": "Terima kasih"
+    }
+  ]
+}
